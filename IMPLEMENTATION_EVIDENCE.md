@@ -1,0 +1,3 @@
+# iEMS implementation evidence (2026-12-28)
+
+The executable implementation is [Khalij iEMS](https://github.com/parsasohrab1/khalij-Intelligent-Energy-Carbon-and-Sustainability-Management-System). The [measured UCI steel benchmark](https://github.com/parsasohrab1/khalij-Intelligent-Energy-Carbon-and-Sustainability-Management-System/blob/c7eaddc950cb559561b63bf89440f31704de5056/docs/STEEL_BENCHMARK.md) includes data, trained model, independent chronological evaluation, and reproducibility instructions. This is TRL 4 at most; it does not validate target olefin/PTA operations or prove carbon savings. See the implementation's evidence and exit criteria, not the synthetic generator in the original SRS, for current maturity.
